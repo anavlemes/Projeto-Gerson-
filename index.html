@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Principal: Base FrontEnd One</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <h1>Projeto Principal: Base FrontEnd One</h1>
+
+<div class="container">
+    <section class="card-cadastro">
+        <h2>Cadastrar Novo Item</h2>
+        <form id="prodForm">
+            <input type="text" id="nome" placeholder="Nome do Produto">
+            <input type="text" id="categoria" placeholder="Categoria">
+            <input type="number" id="preco" placeholder="Preço (R$)">
+            <input type="number" id="estoque" placeholder="Qtd. Estoque">
+            <textarea id="descricao" placeholder="Descrição do Produto"></textarea>
+            <button type="submit" id="btn-cadastrar">Cadastrar no Estoque</button>
+        </form>
+    </section>
+
+    <div class="status-bar">
+        <input type="text" id="busca" placeholder="Buscar itens pelo nome...">
+        <div class="total-caixa">
+            Total em Vendas: <span id="statusCaixa">R$ 0,00</span>
+        </div>
+    </div>
+
+    <section class="estoque-secao">
+        <h2>Estoque Atual</h2>
+        <div class="tabela-header">
+            <span>NOME</span>
+            <span>CATEGORIA</span>
+            <span>PREÇO</span>
+            <span>ESTOQUE</span>
+            <span>AÇÕES</span>
+        </div>
+        <ul id="listaProdutos">
+            </ul>
+    </section>
+</div>
+
+    <script src="js/estoque.js"></script>
+</body>
+</html>
